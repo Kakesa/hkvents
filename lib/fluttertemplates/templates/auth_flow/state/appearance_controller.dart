@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 enum ThemePreference {
   system('System', Icons.brightness_auto_outlined),

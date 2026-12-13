@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:hkvents/fluttertemplates/templates/auth_flow/app.dart';
 
 void main() {

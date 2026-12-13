@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// The default brand color. Everything else is generated from it.
 const Color defaultAuthSeed = Color(0xFF7A3E6B);

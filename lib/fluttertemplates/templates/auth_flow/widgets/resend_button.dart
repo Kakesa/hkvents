@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// A resend action with a cooldown, which starts as soon as it appears since
 /// the first message has only just been sent.

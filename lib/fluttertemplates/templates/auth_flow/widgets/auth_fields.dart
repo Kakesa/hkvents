@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Null when [value] looks like an email address. The server has the last
 /// word, so this only catches typos.

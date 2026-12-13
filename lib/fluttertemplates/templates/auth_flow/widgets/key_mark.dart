@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// The app's one recurring shape: a key whose teeth carry meaning.
 ///
